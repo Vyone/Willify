@@ -1,0 +1,263 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: black;
+    color: white;
+}
+
+.banner {
+    width: 100%;
+    background-color: black;
+    background-size: cover;
+    background-position: center;
+}
+
+.navbar {
+    width: 85%;
+    margin: auto;
+    padding: 35px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    width: 100px;
+    cursor: pointer;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li {
+    list-style: none;
+    display: inline-block;
+    margin: 0 20px;
+    position: relative;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.navbar ul li::after {
+    content: '';
+    height: 3px;
+    width: 0%;
+    background: grey;
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    transition: 0.5s;
+}
+
+.navbar ul li:hover::after, .navbar ul li.active::after {
+    width: 100%;
+}
+
+.content-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: -35px;
+}
+
+.logo-large {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+.lyrics p {
+    line-height: 1.6;
+    text-align: center;
+    font-size: 20px;
+}
+
+.song-container {
+    width: 85%;
+    padding: 80px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    overflow-y: auto;
+}
+
+.song {
+    width: 200px;
+    margin: 0;
+    box-shadow: 0 0 20px 2px rgba(0, 0, 0, .1);
+    transition: 0.4s;
+}
+
+.song img {
+    display: block;
+    width: 100%;
+    border-radius: 5px;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: 17px;
+    width: 100%;
+    margin-top: 10px;
+    font-weight: bolder;
+}
+
+.artist {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: 14px;   
+    width: 100%;
+    margin-top: 3px;
+}
+
+.description {
+    margin-top: 20px;
+}
+
+.description p {
+    color: #bbbbbb;
+}
+
+.description a {
+    color: #bbbbbb;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.description a:hover {
+    text-decoration: underline;
+}
+
+.popup .overlay {
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 1;
+    display: none;
+}
+
+.popup .content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    background: #333; 
+    width: 60vw; 
+    max-width: 800px;
+    height: auto;
+    max-height: 80vh;
+    overflow-y: auto;
+    z-index: 2;
+    text-align: justify;
+    padding: 20px;
+    box-sizing: border-box;
+    color: #fff; 
+}
+
+.popup .close-btn {
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 24px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    z-index: 1;
+}
+
+.popup .close-btn:hover {
+    color: #007BFF;
+}
+
+
+.popup.active .overlay {
+    display: block;
+}
+
+.popup.active .content {
+    transition: all 300ms ease-in-out;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+@media screen and (max-width: 768px) {
+    .navbar {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar ul li {
+        margin: 10px 0;
+    }
+
+    .content-container {
+        margin-top: 0;
+    }
+
+    .logo-large {
+        width: 100px;
+    }
+
+    .lyrics p {
+        font-size: 16px;
+    }
+
+    .song-container {
+        width: 100%;
+        padding: 20px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .song {
+        width: 90%;
+        margin-bottom: 20px;
+    }
+
+    .title, .artist {
+        text-align: center;
+    }
+
+    .popup .content {
+        width: 90vw;
+        max-width: none;
+    }
+
+    .popup .close-btn {
+        right: 10px;
+        top: 10px;
+        width: 25px;
+        height: 25px;
+        font-size: 20px;
+        line-height: 25px;
+    }
+}

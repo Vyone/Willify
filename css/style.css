@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: black;
+    color: white;
+}
+
+.banner {
+    width: 100%;
+    background-color: black;
+    background-size: cover;
+    background-position: center;
+}
+
+.logo {
+    width: 100px;
+    cursor: pointer;
+}
+
+.navbar {
+    width: 85%;
+    margin: auto;
+    padding: 35px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li {
+    list-style: none;
+    display: inline-block;
+    margin: 0 20px;
+    position: relative;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.navbar ul li::after {
+    content: '';
+    height: 3px;
+    width: 0%;
+    background: grey;
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    transition: 0.5s;
+}
+
+.navbar ul li:hover::after {
+    width: 100%;
+}
+
+.navbar ul li a.active {
+    color: #fff;
+}
+
+.navbar ul li.active::after {
+    width: 100%;
+    background: grey;
+}
+
+
+
+.song-container {
+    width: 85%;
+    padding: 80px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    overflow-y: auto;
+}
+
+.song {
+    width: 200px;
+    margin: 0;
+    box-shadow: 0 0 20px 2px rgba(0, 0, 0, .1);
+    transition: 0.4s;
+}
+
+.song img {
+    display: block;
+    width: 100%;
+    border-radius: 5px;
+}
+
+.song:hover {
+    transform: scale(1.3);
+    z-index: 2;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: 17px;
+    width: 100%;
+    margin-top: 10px; 
+    font-weight: bolder;
+}
+
+.artist {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: 14px;
+    width: 100%;
+    margin-top: 3px; 
+}
+
+.information h2{
+    font-size: 20px;
+    margin-top: 500px auto;
+    margin-left: 150px;
+}
+
+.information-footer {
+    position: flex;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    padding: 20px 0;
+    background-color: black;
+}
+
+@media screen and (max-width: 768px) {
+    .navbar {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar ul li {
+        margin: 10px 0;
+    }
+
+    .information h2 {
+        font-size: 18px;
+        margin: 20px;
+        text-align: center;
+    }
+
+    .song-container {
+        width: 100%;
+        padding: 20px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .song {
+        width: 90%;
+        margin-bottom: 20px;
+    }
+
+    .title, .artist {
+        text-align: center;
+    }
+
+    .information-footer {
+        padding: 10px 0;
+    }
+}

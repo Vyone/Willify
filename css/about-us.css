@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: black;
+    color: white;
+}
+
+.banner {
+    width: 100%;
+    background-color: black;
+    background-size: cover;
+    background-position: center;
+}
+
+.logo {
+    width: 100px;
+    cursor: pointer;
+}
+
+.navbar {
+    width: 85%;
+    margin: auto;
+    padding: 35px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li {
+    list-style: none;
+    display: inline-block;
+    margin: 0 20px;
+    position: relative;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.navbar ul li::after {
+    content: '';
+    height: 3px;
+    width: 0%;
+    background: grey;
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    transition: 0.5s;
+}
+
+.navbar ul li:hover::after {
+    width: 100%;
+}
+
+.navbar ul li a.active {
+    color: #fff;
+}
+
+.navbar ul li.active::after {
+    width: 100%;
+    background: grey;
+}
+
+
+
+.content-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: -35px;
+}
+
+.logo-large {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+.information {
+    width: 80%;
+    margin: 50px auto;
+    text-align: left;
+}
+
+.information h1 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.information p {
+    margin-top: 10px;
+    line-height: 1.6;
+    font-size: 16px;
+    text-align: justify;
+}
+
+@media screen and (max-width: 768px) {
+    .navbar {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar ul li {
+        margin: 10px 0;
+    }
+
+    .content-container {
+        margin-top: 0;
+    }
+
+    .logo-large {
+        width: 120px;
+        margin-bottom: 15px;
+    }
+
+    .information {
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    .information h1 {
+        font-size: 20px;
+    }
+
+    .information h2 {
+        font-size: 18px;
+    }
+
+    .information p {
+        font-size: 14px;
+    }
+}
