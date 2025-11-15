@@ -88,7 +88,7 @@ body {
 
 .song-container {
     width: 85%;
-    padding: 80px;
+    padding: 40px;
     margin: 0 auto;
     display: flex;
     flex-wrap: wrap;
@@ -227,9 +227,9 @@ body {
         width: 100px;
     }
 
-    .lyrics p {
+    /* .lyrics p {
         font-size: 16px;
-    }
+    } */
 
     .song-container {
         width: 100%;

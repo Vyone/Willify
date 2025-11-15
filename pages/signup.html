@@ -11,27 +11,27 @@
         <a href="register.html" class="close-btn">&times;</a>
         <div class="form-box login">
             <h2>Sign Up</h2>
-            <form id="registerForm" action="javascript:void(0);" onsubmit="validateForm()">
+            <form id="registerForm" onsubmit="return validateForm(event)">
                 <div class="input-box">
-                    <span class="icon"><img src="./assets/profileicon.webp" alt="Profile Icon"></span>
+                    <span class="icon"><img src="/assets/profileicon.webp" alt="Profile Icon"></span>
                     <input type="text" id="name-data" required>
                     <label>Name</label>
                     <p id="error-name" class="error-message"></p>
                 </div>
                 <div class="input-box">
-                    <span class="icon"><img src="./assets/mailicon.png" alt="Mail Icon"></span>
+                    <span class="icon"><img src="/assets/mailicon.png" alt="Mail Icon"></span>
                     <input type="email" id="email-data" required>
                     <label>Email</label>
                     <p id="error-email" class="error-message"></p>
                 </div>
                 <div class="input-box">
-                    <span class="icon"><img src="./assets/passwordicon.png" alt="Lock Icon"></span>
+                    <span class="icon"><img src="/assets/passwordicon.png" alt="Lock Icon"></span>
                     <input type="password" id="pass-data" required>
                     <label>Password</label>
                     <p id="error-pass" class="error-message"></p>
                 </div>
                 <div class="input-box">
-                    <span class="icon"><img src="./assets/calendaricon.png" alt="Calendar Icon"></span>
+                    <span class="icon"><img src="/assets/calendaricon.png" alt="Calendar Icon"></span>
                     <input type="text" id="age-data" required>
                     <label>Age</label>
                     <p id="error-age" class="error-message"></p>
@@ -50,7 +50,10 @@
                     <input type="checkbox" id="agreement" required>
                     <label>You must agree to the EULA</label>
                 </div>
+
+                <!-- Submit Button -->
                 <button type="submit" class="btn">Create an account</button>
+
                 <div class="login-register">
                     <p>Already have an account?
                     <a href="login.html" class="login-link">Log in</a></p>
@@ -58,7 +61,7 @@
             </form>
         </div>
     </div>
-    <script src="script.js"></script>
+
+    <script src="/script.js"></script>
 </body>
 </html>
-

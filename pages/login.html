@@ -11,16 +11,17 @@
         <a href="register.html" class="close-btn">&times;</a>
         <div class="form-box login">
             <h2>Login</h2>
-            <form id="registerForm" action="javascript:void(0);" onsubmit="validateForm()">
+            <!-- <form id="registerForm" action="javascript:void(0);" onsubmit="validateForm()"> -->
+            <form id="registerForm" onsubmit="return validateForm(event)">
                 <div class="input-box">
-                    <span class="icon"><img src="./assets/mailicon.png" alt="Mail Icon"></span>
-                    <input type="email" required>
+                    <span class="icon"><img src="/assets/mailicon.png" alt="Mail Icon"></span>
+                    <input type="email" id="email-data" required>
                     <label>Email</label>
                     <p id="error-email" class="error-message"></p>
                 </div>
                 <div class="input-box">
-                    <span class="icon"><img src="./assets/passwordicon.png" alt="Lock Icon"></span>
-                    <input type="password" required>
+                    <span class="icon"><img src="/assets/passwordicon.png" alt="Lock Icon"></span>
+                    <input type="password" id="pass-data" required>
                     <label>Password</label>
                     <p id="error-pass" class="error-message"></p>
                 </div>
@@ -36,6 +37,6 @@
             </form>
         </div>
     </div>
-    <script src="script.js"></script>
+    <script src="/script.js"></script>
 </body>
 </html>
